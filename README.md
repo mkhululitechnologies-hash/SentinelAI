@@ -116,5 +116,5 @@ curl http://localhost:8000/health
 
 Built by **Mkhululi Technologies**
 - 🌐 [mkhululitechnologies.com](https://mkhululitechnologies.com)
-- 📧 hello@mkhululitechnologies.com
+- 📧 mkhululitechnologies@gmail.com
 - 💬 [WhatsApp](https://wa.me/27631274500)
